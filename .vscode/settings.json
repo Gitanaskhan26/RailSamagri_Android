@@ -1,0 +1,13 @@
+{
+    "java.configuration.updateBuildConfiguration": "interactive",
+    "files.exclude": {
+        "**/RailwayApp/src/**": true
+    },
+    "search.exclude": {
+        "**/RailwayApp/src/**": true
+    },
+    "eslint.workingDirectories": [
+        "mobile-app"
+    ],
+    "typescript.preferences.includePackageJsonAutoImports": "off"
+}
